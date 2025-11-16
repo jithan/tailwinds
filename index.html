@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banner Slider</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200">
+
+    <div id="slider" class="relative w-full mx-auto overflow-hidden">
+        <div class="relative w-full h-[250px] md:h-[400px]">
+            <!-- Slides -->
+            <div class="absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0 bg-center bg-cover" style="background-image: url('https://via.placeholder.com/1200x400/ff7f7f/ffffff?text=Slide+1');">
+                <div class="absolute inset-0 bg-black opacity-40"></div>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                    <h2 class="text-4xl font-bold">Slide 1 Title</h2>
+                    <p class="mt-2 text-xl">Subtitle for slide 1</p>
+                </div>
+            </div>
+            <div class="absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0 bg-center bg-cover" style="background-image: url('https://via.placeholder.com/1200x400/7f7fff/ffffff?text=Slide+2');">
+                <div class="absolute inset-0 bg-black opacity-40"></div>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                    <h2 class="text-4xl font-bold">Slide 2 Title</h2>
+                    <p class="mt-2 text-xl">Subtitle for slide 2</p>
+                </div>
+            </div>
+            <div class="absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0 bg-center bg-cover" style="background-image: url('https://via.placeholder.com/1200x400/7fff7f/ffffff?text=Slide+3');">
+                <div class="absolute inset-0 bg-black opacity-40"></div>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                    <h2 class="text-4xl font-bold">Slide 3 Title</h2>
+                    <p class="mt-2 text-xl">Subtitle for slide 3</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prev/Next Buttons -->
+        <button id="prev" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-white/50 text-black p-2 rounded-full hover:bg-white focus:outline-none">
+            &#10094;
+        </button>
+        <button id="next" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-white/50 text-black p-2 rounded-full hover:bg-white focus:outline-none">
+            &#10095;
+        </button>
+
+        <!-- Pagination Dots -->
+        <div id="dots" class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
